@@ -1,2 +1,1 @@
-# Appdev
-My first repository.
+# My Favorite Series: *On The Wings Of Love*
